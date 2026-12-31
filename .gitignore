@@ -1,0 +1,13 @@
+
+# Environment variables
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Database
+database.db
+
+# Logs
+*.log
